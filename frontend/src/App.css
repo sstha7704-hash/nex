@@ -1,0 +1,64 @@
+/* Global Styles for Nexora */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #EAEAEA;
+  color: #000000;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* Selection styles */
+::selection {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+::-moz-selection {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+/* Smooth transitions for interactive elements */
+button,
+a {
+  transition: opacity 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Prevent layout shift */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAEAEA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333333;
+}
